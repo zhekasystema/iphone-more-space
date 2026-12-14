@@ -75,7 +75,7 @@ xcodebuild -project PhotoCare.xcodeproj -scheme PhotoCare -destination 'generic/
 
 ### Лицензия
 
-[MIT](LICENSE) © 2026 Evgeny Fed
+[MIT](LICENSE) © 2026 Евгений Федь
 
 ---
 
@@ -115,4 +115,4 @@ You need a Mac with Xcode 27+ and an iPhone on iOS 17+. A free Apple ID is enoug
 
 ### License
 
-[MIT](LICENSE) © 2026 Evgeny Fed
+[MIT](LICENSE) © 2026 Евгений Федь
